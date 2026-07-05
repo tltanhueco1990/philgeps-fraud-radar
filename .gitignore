@@ -1,0 +1,16 @@
+# Datasets (Prevent GitHub Crash)
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+
+# Python Virtual Environments
+venv/
+env/
+.venv/
+
+# Caches and Compiled Code
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/
